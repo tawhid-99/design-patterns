@@ -1,0 +1,27 @@
+[2026-05-25T11:48:35.529Z] [INFO] Server logs cleared by user request.
+[2026-05-25T11:52:05.678Z] [INFO] [Decorator Security] Access Granted to POST /api/pay.
+[2026-05-25T11:52:05.690Z] [INFO] [Payment Controller] Request to process $312.62 payment via paypal
+[2026-05-25T11:52:05.696Z] [INFO] [Strategy - PayPal] Transferring $312.62 from PayPal wallet account: "jane.doe@paypal-sandbox.com"
+[2026-05-25T11:52:06.060Z] [INFO] [Observer - Email Alert] Simulated email dispatched to "jane.doe@paypal-sandbox.com" for event type: PAYMENT_PROCESSED.
+[2026-05-25T11:52:06.064Z] [INFO] [Observer - SMS Alert] Simulated SMS dispatched to "+15559990111" for event type: PAYMENT_PROCESSED.
+[2026-05-25T11:52:06.067Z] [WARN] [Observer - Security Audit] SECURITY LOG: Audit trace recorded for "txn-pp-1779709926059-594" doing event: PAYMENT_PROCESSED.
+[2026-05-25T11:52:06.071Z] [DEBUG] [Observer - Analytics] ANALYTICS METRIC: Ingested event PAYMENT_PROCESSED with payload summary: {"id":"txn-pp-1779709926059-594","amount":312.62,"method":"p...
+[2026-05-25T11:52:20.054Z] [INFO] [Decorator Security] Access Granted to POST /api/pay.
+[2026-05-25T11:52:20.062Z] [INFO] [Payment Controller] Request to process $312.62 payment via crypto
+[2026-05-25T11:52:20.069Z] [INFO] [Strategy - Crypto] Processing token ledger sweep of $312.62 on network "Ethereum ERC20"
+[2026-05-25T11:52:20.074Z] [DEBUG] [Strategy - Crypto] Ingestion Wallet Destination: "0x71C7656EC7ab88b098defB751B7401B5f6d8976F"
+[2026-05-25T11:52:20.585Z] [INFO] [Observer - Email Alert] Simulated email dispatched to "customer@sandbox-payments.net" for event type: PAYMENT_PROCESSED.
+[2026-05-25T11:52:20.592Z] [INFO] [Observer - SMS Alert] Simulated SMS dispatched to "+15559990111" for event type: PAYMENT_PROCESSED.
+[2026-05-25T11:52:20.599Z] [WARN] [Observer - Security Audit] SECURITY LOG: Audit trace recorded for "txn-eth-1779709940584-890" doing event: PAYMENT_PROCESSED.
+[2026-05-25T11:52:20.606Z] [DEBUG] [Observer - Analytics] ANALYTICS METRIC: Ingested event PAYMENT_PROCESSED with payload summary: {"id":"txn-eth-1779709940584-890","amount":312.62,"method":"...
+[2026-05-25T11:52:25.649Z] [INFO] [Decorator Security] Access Granted to POST /api/pay.
+[2026-05-25T11:52:25.659Z] [INFO] [Payment Controller] Request to process $500.00 payment via crypto
+[2026-05-25T11:52:25.665Z] [INFO] [Strategy - Crypto] Processing token ledger sweep of $500.00 on network "Ethereum ERC20"
+[2026-05-25T11:52:25.677Z] [DEBUG] [Strategy - Crypto] Ingestion Wallet Destination: "0x71C7656EC7ab88b098defB751B7401B5f6d8976F"
+[2026-05-25T11:52:26.197Z] [INFO] [Observer - Email Alert] Simulated email dispatched to "customer@sandbox-payments.net" for event type: PAYMENT_PROCESSED.
+[2026-05-25T11:52:26.203Z] [INFO] [Observer - SMS Alert] Simulated SMS dispatched to "+15559990111" for event type: PAYMENT_PROCESSED.
+[2026-05-25T11:52:26.209Z] [WARN] [Observer - Security Audit] SECURITY LOG: Audit trace recorded for "txn-eth-1779709946196-996" doing event: PAYMENT_PROCESSED.
+[2026-05-25T11:52:26.214Z] [DEBUG] [Observer - Analytics] ANALYTICS METRIC: Ingested event PAYMENT_PROCESSED with payload summary: {"id":"txn-eth-1779709946196-996","amount":500,"method":"cry...
+[2026-05-25T11:53:30.373Z] [INFO] hii
+[2026-05-25T11:53:36.948Z] [WARN] hiii
+[2026-05-25T11:53:43.725Z] [ERROR] jjnjn
